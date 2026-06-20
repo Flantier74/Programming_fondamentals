@@ -6,7 +6,7 @@
 /*   By: cribstei <cribstei@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/29 16:02:18 by cribstei          #+#    #+#             */
-/*   Updated: 2026/05/04 12:51:26 by cribstei         ###   ########.fr       */
+/*   Updated: 2026/06/03 19:50:54 by cribstei         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -47,7 +47,7 @@ int	ft_printf(const char *str, ...)
 
 	va_start(args, str);
 	i = 0;
-	if (!*str)
+	if (!str && !*str)
 		return (-1);
 	while (*str)
 	{
