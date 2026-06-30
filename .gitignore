@@ -1,0 +1,9 @@
+test
+a.out
+*.o
+*.txt
+brouillon.txt
+*.pdf
+push_swap
+.gitignore
+*checker
